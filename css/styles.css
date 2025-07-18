@@ -707,7 +707,10 @@ h6,
 }
 
 .font-farmhouse {
-  font-family: "Farmhouse", sans-serif;
+  /* font-size: 60px;
+  font-weight: 600; */
+   font-family: "Farmhouse" ;
+  /* font-family: "Farmhouse", sans-serif; */
 }
 
 .font-sarabun {
@@ -723,6 +726,7 @@ h6,
 }
 
 .font-snowfall {
+  /* font-family: "Nunito Sans "; */
   font-family: "GlitterySnowfall", sans-serif;
 }
 
@@ -1822,7 +1826,7 @@ a.text-white {
   width: 60px;
   height: 59px;
   border-radius: 50%;
-  background-color: var(--Primary);
+  background-color: #373435;
   display: -webkit-box;
   display: -moz-box;
   display: -ms-flexbox;
@@ -2658,7 +2662,7 @@ a.text-white {
 .footer {
   background-color: var(--Primary);
   padding-top: 123px;
-  margin-top: 20px;
+  /* margin-top: 20px; */
   position: relative;
 }
 .footer .footer-top {
@@ -3322,7 +3326,7 @@ a.text-white {
   align-items: center;
   justify-content: center;
   gap: 34px;
-  background-color: var(--Primary);
+  background-color: #373435;
   color: var(--White);
   padding: 6px 5px 6px 35px;
   border-radius: 28px;
@@ -3358,7 +3362,7 @@ a.text-white {
   -ms-transition: all 0.3s ease;
   -o-transition: all 0.3s ease;
   transition: all 0.3s ease;
-  background-color: var(--Secondary);
+  background-color: #dcac62;
   border-radius: 50%;
   position: relative;
 }
@@ -8429,7 +8433,7 @@ i.fs-12 {
   border-right: 1px dashed var(--Border-5);
 }
 .wg-counter .icon {
-  margin-bottom: 38px;
+  margin-bottom: 22px;
 }
 .wg-counter .icon i {
   font-size: 35px;
@@ -9154,7 +9158,7 @@ i.fs-12 {
   max-width: 270px;
 }
 .box-icon.style-4 .icon {
-  background-color: var(--Text-4);
+  background-color: #ececec;
   width: 80px;
   height: 80px;
   margin-bottom: 31px;
@@ -16020,7 +16024,7 @@ i.fs-12 {
     padding-top: 0px;
   }
   .s-counter {
-    padding: 60px 0px 65px 0px;
+    /* padding: 60px 0px 65px 0px; */
   }
   .s-testimonial {
     padding-bottom: 80px;
