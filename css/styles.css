@@ -8405,15 +8405,51 @@ i.fs-12 {
 }
 
 .wg-counter {
-  display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
-  display: -webkit-flex;
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: space-between;
-  padding: 20px 0px;
+  gap: 20px;
 }
+
+.counter-item {
+  flex: 1 1 22%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Important to align icon at top */
+  text-align: center;
+  padding: 20px;
+  /* min-height: 400px;  */
+  box-sizing: border-box;
+  background-color: transparent;
+  border-radius: 20px;
+  /* border: 1px solid var(--Border-5); */
+  /* transition: all 0.3s ease;   */
+  /* position: relative; */
+  /* border-end-end-radius: -50px; */
+
+}
+
+.counter-item .icon img {
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.counter-item .sub {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.counter-item p {
+  color: white;
+  text-align: justify;
+}
+
+
+
+
 .wg-counter.p-0 {
   padding: 0px;
 }
@@ -8426,7 +8462,7 @@ i.fs-12 {
   align-items: center;
   justify-content: space-between;
   flex-direction: column;
-  max-width: 300px;
+  /* max-width: 300px; */
   width: 100%;
 }
 .wg-counter .counter-item:not(:last-child) {
@@ -8474,12 +8510,12 @@ i.fs-12 {
   line-height: 50px;
   font-weight: 700;
 }
-.wg-counter .sub {
+/* .wg-counter .sub {
   font-size: 20px;
   font-family: "Work Sans", sans-serif;
   color: var(--White);
   font-weight: 500;
-}
+} */
 .wg-counter.style-2 {
   max-width: 440px;
   width: 100%;
@@ -12341,8 +12377,10 @@ i.fs-12 {
 }
 .has-img-item .s-img-item.item-1 {
   position: absolute;
-  top: -30px;
+  top: -5px;
+  /* bottom: -100px; */
   width: 100%;
+  height: 100px;
 }
 .has-img-item .s-img-item.item-1.t--40 {
   top: -40px;
@@ -17752,7 +17790,8 @@ i.fs-12 {
     width: 50%;
     max-width: unset;
     border: unset !important;
-    padding: 0px 15px;
+    padding: 0px 20px;
+    padding-right: 5px;
   }
   .s-testimonial .content-wrap {
     flex-wrap: wrap;
@@ -19173,6 +19212,7 @@ i.fs-12 {
   }
   .s-our-expertise .card-provide .image {
     max-width: 200px;
+    
   }
   .s-our-expertise .card-provide br {
     display: none;
