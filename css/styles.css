@@ -1,20 +1,8 @@
 @charset "UTF-8";
 /* ---------------------------------------------------------
-    * Name: Donal Farm
-    * Version: 1.0.1 (Update 26/02/2025)
-    * Author: Themesflat
-    * Author URI: http://themesflat.com 
 
-	* Abstracts variable
 
-    * Reset css styles
-
-    * Widget
-
-    * Components
-
-    * Section
-
+	
     * Responsive
  ------------------------------------------------------------------------------ */
 /*--------- Abstracts variable ---------- */
@@ -1633,7 +1621,7 @@ a.text-white {
 .header .header-inner .nav-list .item a {
   font-family: "Work Sans", sans-serif;
   font-weight: 500;
-  line-height: 120px;
+  /* line-height: 70px; */
   display: block;
   font-size: 18px;
 }
@@ -8438,7 +8426,7 @@ i.fs-12 {
 .counter-item .sub {
   font-weight: bold;
   font-size: 18px;
-  margin-bottom: 10px;
+  /* margin-bottom: 10px; */
   color: white;
 }
 
@@ -13589,7 +13577,7 @@ i.fs-12 {
   margin-right: 0px;
   position: relative;
 }
-.s-our-agriculture.style-2 .content-section .image-wrap::after {
+/* .s-our-agriculture.style-2 .content-section .image-wrap::after {
   content: "";
   position: absolute;
   width: 1px;
@@ -13599,7 +13587,7 @@ i.fs-12 {
   z-index: 0;
   box-shadow: 0px 1px 105px 80px var(--Secondary);
   border-radius: 50%;
-}
+} */
 .s-our-agriculture.style-2 .content-section .image {
   max-width: 478px;
   position: relative;
@@ -16120,7 +16108,8 @@ i.fs-12 {
   }
   .header .header-inner .header-left .logo-site {
     padding-top: 0px;
-    padding-right: 60px;
+    padding-right: 50px;
+    padding-left: 30px;
   }
   .header .header-inner .header-left .nav-list {
     gap: 34px;
@@ -16914,7 +16903,7 @@ i.fs-12 {
     padding: 0px 15px;
   }
   .header {
-    padding: 15px 0px;
+    padding: 9px 0px;
   }
   .header .logo-site {
     padding-right: 0px !important;
@@ -16981,6 +16970,13 @@ i.fs-12 {
   }
   .article-blog-item .content .entry-meta .entry:not(:last-child)::after {
     content: "";
+  }
+}
+
+@media (max-width: 767px) {
+  .header .header-inner .header-left .logo-site {
+   
+    padding: 0px !important;
   }
 }
 @media (max-width: 991px) {
