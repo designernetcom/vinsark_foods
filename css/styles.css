@@ -5668,7 +5668,7 @@ table th {
   padding: 111px 0px 50px;
   position: relative;
   z-index: 0;
-  background-image: url("../images/page-title/blog-full-w.jpg");
+  background-image: url("images/banner/basmati-banner.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -5790,7 +5790,7 @@ table th {
   margin-bottom: -20px;
 }
 .main-content.pt-93 {
-  padding-top: 93px;
+  padding-top: 29px;
 }
 .main-content.page-blog-single {
   padding: 110px 0px 111px;
@@ -6155,7 +6155,7 @@ table th {
 
 .icon.style-circle {
   border-radius: 50%;
-  background-color: var(--Secondary);
+  background-color: #E6F4EA  ;
   display: -webkit-box;
   display: -moz-box;
   display: -ms-flexbox;
@@ -7886,9 +7886,9 @@ a.mapboxgl-ctrl-logo {
   -o-transition: all 0.5s ease;
   transition: all 0.5s ease;
 }
-.img-hover:hover .hover-item img {
+/* .img-hover:hover .hover-item img {
   transform: scale(1.15);
-}
+} */
 .img-hover:hover .hover-item-2 img {
   transform: scale(1.2);
 }
@@ -13477,7 +13477,7 @@ i.fs-12 {
   overflow: hidden;
 }
 .s-our-agriculture .content-section .content {
-  padding-top: 61px;
+  padding-top: 50px;
   max-width: 660px;
   width: 100%;
   margin-left: auto;
@@ -13627,7 +13627,7 @@ i.fs-12 {
 }
 .s-our-agriculture.style-3 {
   background-color: var(--Bg-8);
-  padding: 109px 0px 293px 0px;
+  padding: 109px 0px 200px 0px;
   margin-top: -30px;
   position: relative;
 }
